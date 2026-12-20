@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#E31B32" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#6B0A18" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0B0B0E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crimsonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF334F"/>
+      <stop offset="55%" stop-color="#E31B32"/>
+      <stop offset="100%" stop-color="#A80F24"/>
+    </linearGradient>
+    <linearGradient id="nStroke" x1="20%" y1="10%" x2="80%" y2="90%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#F5F5F7"/>
+      <stop offset="100%" stop-color="#FF334F"/>
+    </linearGradient>
+    <linearGradient id="orbitGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#FF334F" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#E31B32" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FF334F" stop-opacity="0.85"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Rounded obsidian badge -->
+  <rect x="20" y="20" width="472" height="472" rx="108" fill="#0B0B0E" stroke="#252530" stroke-width="4"/>
+  <rect x="20" y="20" width="472" height="472" rx="108" fill="url(#bgGlow)"/>
+
+  <!-- Subtle inner border ring -->
+  <rect x="34" y="34" width="444" height="444" rx="96" fill="none" stroke="#E31B32" stroke-opacity="0.18" stroke-width="2"/>
+
+  <!-- Orbital neural ring (tilted ellipse) -->
+  <g transform="rotate(-28 256 256)" filter="url(#softGlow)">
+    <ellipse cx="256" cy="256" rx="176" ry="74" fill="none" stroke="url(#orbitGrad)" stroke-width="6"/>
+  </g>
+
+  <!-- Secondary faint orbital arc -->
+  <g transform="rotate(34 256 256)">
+    <ellipse cx="256" cy="256" rx="154" ry="58" fill="none" stroke="#E31B32" stroke-opacity="0.28" stroke-width="3" stroke-dasharray="14 14"/>
+  </g>
+
+  <!-- Stylized geometric N -->
+  <g filter="url(#softGlow)">
+    <!-- Left pillar -->
+    <path d="M168 358 L168 154 C168 144 176 136 186 136 L202 136 C210 136 218 140 223 147 L300 264 L300 154 C300 144 308 136 318 136 L332 136 C342 136 350 144 350 154 L350 358 C350 368 342 376 332 376 L316 376 C308 376 300 372 295 365 L218 248 L218 358 C218 368 210 376 200 376 L186 376 C176 376 168 368 168 358 Z" fill="url(#crimsonGrad)"/>
+    <!-- Crisp inner diagonal highlight -->
+    <path d="M194 156 L206 156 L322 338 L310 338 Z" fill="#FFFFFF" fill-opacity="0.18"/>
+    <!-- Left vertical light accent -->
+    <rect x="184" y="156" width="12" height="196" rx="6" fill="url(#nStroke)" fill-opacity="0.9"/>
+  </g>
+
+  <!-- Orbital neural nodes -->
+  <g filter="url(#softGlow)">
+    <circle cx="409" cy="175" r="14" fill="#FF334F"/>
+    <circle cx="409" cy="175" r="6" fill="#FFFFFF"/>
+    <circle cx="105" cy="337" r="9" fill="#E31B32"/>
+    <circle cx="345" cy="144" r="6" fill="#FFFFFF" fill-opacity="0.95"/>
+  </g>
+</svg>

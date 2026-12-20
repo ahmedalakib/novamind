@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="cMark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF334F"/>
+      <stop offset="100%" stop-color="#C81228"/>
+    </linearGradient>
+    <linearGradient id="oMark" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#FF334F"/>
+      <stop offset="50%" stop-color="#E31B32" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FF334F"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="rotate(-28 128 128)">
+    <ellipse cx="128" cy="128" rx="108" ry="44" fill="none" stroke="url(#oMark)" stroke-width="6"/>
+  </g>
+
+  <path d="M74 190 L74 66 C74 59 80 53 87 53 L97 53 C102 53 107 56 110 61 L155 130 L155 66 C155 59 161 53 168 53 L177 53 C184 53 190 59 190 66 L190 190 C190 197 184 203 177 203 L167 203 C162 203 157 200 154 195 L109 126 L109 190 C109 197 103 203 96 203 L87 203 C80 203 74 197 74 190 Z" fill="url(#cMark)"/>
+  <rect x="85" y="66" width="8" height="122" rx="4" fill="#F5F5F7" fill-opacity="0.9"/>
+
+  <circle cx="222" cy="78" r="9" fill="#FF334F"/>
+  <circle cx="222" cy="78" r="4" fill="#FFFFFF"/>
+  <circle cx="34" cy="178" r="6" fill="#E31B32"/>
+</svg>
